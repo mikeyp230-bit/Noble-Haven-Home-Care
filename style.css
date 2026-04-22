@@ -1,0 +1,378 @@
+body
+{
+margin:0px;
+padding:0px;
+background-color:#FFFFFF;
+font-family:Arial;
+color:#333333;
+}
+
+#page-container
+{
+width:960px;
+margin:auto;
+background-color:#FFFFFF;
+}
+
+#navigation
+{
+background-color:#FFFFFF;
+height:60px;
+border-bottom:1px solid #B1B1B1;
+}
+
+#logo
+{
+float:left;
+padding:18px;
+font-weight:bold;
+color:#1F4E79;
+font-size:22px;
+}
+
+#menu
+{
+float:right;
+padding-top:20px;
+padding-right:10px;
+}
+
+#menu a
+{
+text-decoration:none;
+color:#1F4E79;
+margin-left:15px;
+font-weight:bold;
+font-size:16px;
+}
+
+#menu a.contactbtn
+{
+background-color:#2CBC2C;
+color:#FFFFFF;
+padding:8px 10px;
+text-decoration:none;
+}
+
+#hero
+{
+text-align:center;
+padding:40px 30px;
+background-color:#FFFFFF;
+border-bottom:1px solid #B1B1B1;
+}
+
+#hero h1
+{
+color:#1F4E79;
+font-size:34px;
+margin-bottom:15px;
+}
+
+#hero p
+{
+font-size:16px;
+line-height:24px;
+color:#666666;
+width:80%;
+margin:auto;
+margin-bottom:15px;
+}
+
+.section
+{
+padding:30px;
+background-color:#FFFFFF;
+border-bottom:1px solid #B1B1B1;
+}
+
+.leftimage
+{
+float:left;
+width:340px;
+}
+
+.leftimage img
+{
+border:1px solid #B1B1B1;
+}
+
+.leftimage h2
+{
+color:#1F4E79;
+font-size:28px;
+}
+
+.leftimage p
+{
+color:#666666;
+font-size:16px;
+line-height:24px;
+}
+
+.righttext
+{
+float:right;
+width:500px;
+margin-top:0px;
+}
+
+.righttext h2
+{
+color:#1F4E79;
+font-size:28px;
+margin-top:0px;
+margin-bottom:15px;
+}
+
+.righttext p
+{
+font-size:16px;
+line-height:24px;
+color:#666666;
+}
+
+.middle-section
+{
+text-align:center;
+padding:40px 30px;
+background-color:#F2F2F2;
+border-bottom:1px solid #B1B1B1;
+}
+
+.middle-section h2
+{
+color:#1F4E79;
+font-size:30px;
+margin-bottom:15px;
+}
+
+.middle-section p
+{
+font-size:16px;
+line-height:24px;
+color:#666666;
+width:80%;
+margin:auto;
+margin-bottom:15px;
+}
+
+.contact-section
+{
+text-align:center;
+padding:40px 30px;
+background-color:#FFFFFF;
+border-bottom:1px solid #B1B1B1;
+}
+
+.contact-section h2
+{
+color:#1F4E79;
+font-size:30px;
+margin-bottom:15px;
+}
+
+.contact-section p
+{
+font-size:16px;
+line-height:24px;
+color:#666666;
+width:80%;
+margin:auto;
+margin-bottom:15px;
+}
+
+.phone
+{
+font-size:24px;
+font-weight:bold;
+color:#2CBC2C;
+}
+
+#footer
+{
+background-color:#FFFFFF;
+padding:15px;
+color:#1F4E79;
+border-top:1px solid #B1B1B1;
+}
+
+.footer-left
+{
+float:left;
+font-size:14px;
+}
+
+.footer-right
+{
+float:right;
+font-size:14px;
+}
+
+.clear
+{
+clear:both;
+}
+
+table
+{
+background-color:#FFFFFF;
+color:#000000;
+margin:auto;
+}
+
+th
+{
+background-color:#1F4E79;
+color:#FFFFFF;
+text-align:center;
+}
+
+td
+{
+text-align:center;
+}
+
+input, textarea
+{
+border:1px solid #B1B1B1;
+padding:8px;
+font-family:Arial;
+font-size:14px;
+}
+
+#inner-page
+{
+padding:30px 35px;
+background-color:#FFFFFF;
+border-bottom:1px solid #B1B1B1;
+}
+
+#inner-page h1
+{
+color:#1F4E79;
+font-size:34px;
+margin-bottom:20px;
+}
+
+#inner-page h2
+{
+color:#1F4E79;
+font-size:26px;
+margin-top:15px;
+margin-bottom:15px;
+}
+
+#inner-page hr
+{
+border:0px;
+border-top:1px solid #B1B1B1;
+margin-top:15px;
+margin-bottom:15px;
+}
+
+.intro-text
+{
+font-size:16px;
+line-height:24px;
+width:85%;
+color:#666666;
+}
+
+.text-image-section
+{
+padding-top:10px;
+padding-bottom:10px;
+}
+
+.section-text
+{
+float:left;
+width:55%;
+}
+
+.section-text p
+{
+font-size:16px;
+line-height:24px;
+color:#666666;
+}
+
+.section-image
+{
+float:right;
+width:35%;
+text-align:right;
+padding-top:10px;
+}
+
+.section-image img
+{
+border:1px solid #B1B1B1;
+}
+
+.why-choose-section
+{
+text-align:center;
+padding-top:15px;
+padding-bottom:15px;
+}
+
+.why-box
+{
+float:left;
+width:33%;
+padding-top:20px;
+padding-bottom:20px;
+border-right:1px solid #B1B1B1;
+}
+
+.why-box h3
+{
+color:#1F4E79;
+font-size:22px;
+font-weight:normal;
+}
+
+.why-box p
+{
+font-size:15px;
+line-height:22px;
+color:#666666;
+padding-left:10px;
+padding-right:10px;
+}
+
+.bottom-contact
+{
+text-align:center;
+padding-top:20px;
+padding-bottom:20px;
+}
+
+.bottom-contact p
+{
+font-size:16px;
+line-height:24px;
+color:#666666;
+}
+
+.contact-line
+{
+font-weight:bold;
+color:#1F4E79;
+}
+
+.btn.btn-success
+{
+background-color:#2CBC2C;
+border-color:#2CBC2C;
+color:#FFFFFF;
+}
+
+.btn.btn-primary
+{
+background-color:#1F4E79;
+border-color:#1F4E79;
+color:#FFFFFF;
+}
